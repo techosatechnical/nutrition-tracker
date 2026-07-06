@@ -18,7 +18,6 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "FuelUp",
   description: "Hydration and Nutrition Tracker",
-  manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
