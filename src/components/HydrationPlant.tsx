@@ -53,14 +53,7 @@ export default function HydrationPlant({ currentTaps, targetTaps, onAdd }: Props
         </p>
       </div>
 
-      <div className="grid grid-cols-3 gap-2 w-full">
-        <button
-          onClick={() => onAdd(1)}
-          className="flex flex-col items-center justify-center bg-blue-50 hover:bg-blue-100 text-blue-700 rounded-2xl py-3 px-1 transition-colors active:scale-95 border border-blue-100"
-        >
-          <Droplets className="w-5 h-5 mb-1" />
-          <span className="text-[10px] font-bold text-center leading-tight">Fountain<br/>Sip</span>
-        </button>
+      <div className="grid grid-cols-2 gap-2 w-full">
         <button
           onClick={() => onAdd(2)}
           className="flex flex-col items-center justify-center bg-blue-500 hover:bg-blue-600 text-white rounded-2xl py-3 px-1 transition-colors shadow-sm active:scale-95"

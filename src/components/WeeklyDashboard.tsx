@@ -12,7 +12,7 @@ export default function WeeklyDashboard() {
     };
 
     fetchLogs();
-    
+
     window.addEventListener('fuelup-data-updated', fetchLogs);
     return () => window.removeEventListener('fuelup-data-updated', fetchLogs);
   }, []);
@@ -50,9 +50,9 @@ export default function WeeklyDashboard() {
 
   return (
     <div className="flex flex-col gap-6 w-full pb-20">
-      
+
       <div>
-        <h1 className="text-3xl font-black font-display text-slate-800">Your Week 📅</h1>
+        <h1 className="text-3xl font-black font-display text-slate-800">Your Week </h1>
         <p className="text-slate-500 font-medium mt-1">Patterns from the last 7 days</p>
       </div>
 
@@ -67,11 +67,11 @@ export default function WeeklyDashboard() {
             const dateObj = new Date(log.date);
             const dayStr = dateObj.toLocaleDateString('en-US', { weekday: 'short' });
             const isToday = idx === logs.length - 1;
-            
+
             return (
               <div key={idx} className="flex flex-col items-center gap-2">
                 <div className={`w-8 h-12 bg-blue-100 rounded-lg relative overflow-hidden ${isToday ? 'ring-2 ring-[#FF6B2C] ring-offset-2' : ''}`}>
-                  <div 
+                  <div
                     className="absolute bottom-0 left-0 w-full bg-blue-400 transition-all duration-1000 rounded-b-lg"
                     style={{ height: `${height}%` }}
                   />
@@ -96,11 +96,11 @@ export default function WeeklyDashboard() {
               <span className="text-[10px] font-bold text-slate-400 block">out of 28 possible this week</span>
             </div>
           </div>
-          
+
           <div className="flex flex-wrap gap-1.5 mb-5">
-           {Array.from({ length: 28 }).map((_, i) => (
-             <div key={i} className={`w-2.5 h-2.5 rounded-full ${i < totalColorsThisWeek ? 'bg-[#FF6B2C]' : 'bg-orange-200/40'}`}></div>
-           ))}
+            {Array.from({ length: 28 }).map((_, i) => (
+              <div key={i} className={`w-2.5 h-2.5 rounded-full ${i < totalColorsThisWeek ? 'bg-[#FF6B2C]' : 'bg-orange-200/40'}`}></div>
+            ))}
           </div>
 
           <div className="grid grid-cols-2 gap-2">
@@ -151,10 +151,10 @@ export default function WeeklyDashboard() {
         <h2 className="font-bold text-lg text-slate-800 mb-3 flex items-center">
           <span className="text-purple-500 mr-2 text-xl">🌙</span> Rest & Recharge
         </h2>
-        
+
         <div className="bg-white border-2 border-purple-100 rounded-3xl p-5 shadow-sm">
           <div className="grid grid-cols-2 gap-4 mb-4">
-            
+
             {/* Avg Sleep */}
             <div className="bg-slate-900 rounded-2xl p-3 text-white relative overflow-hidden">
               <div className="absolute top-1 right-2 text-xs opacity-50">✨</div>

@@ -67,13 +67,6 @@ export default function HydrationThermos({ currentTaps, targetTaps, onAdd }: Pro
       {/* Buttons */}
       <div className="grid grid-cols-2 gap-3 w-full">
         <button
-          onClick={() => onAdd(1)}
-          className="flex flex-col items-center justify-center bg-blue-500 hover:bg-blue-600 text-white rounded-2xl py-4 px-2 transition-transform active:scale-95 shadow-sm"
-        >
-          <Droplets className="w-6 h-6 mb-1" />
-          <span className="font-bold text-sm">Fountain Sip (+1)</span>
-        </button>
-        <button
           onClick={() => onAdd(2)}
           className="flex flex-col items-center justify-center bg-blue-500 hover:bg-blue-600 text-white rounded-2xl py-4 px-2 transition-transform active:scale-95 shadow-sm"
         >
